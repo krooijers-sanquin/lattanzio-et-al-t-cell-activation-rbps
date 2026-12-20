@@ -51,7 +51,6 @@ bokeh = "^3.4.0"
 watchfiles = "^0.21.0"
 python-dotenv = "^1.0.1"
 umap-learn = "^0.5.6"
-torch = "^2.3.0"
 itables = "^2.1.4"
 altair = {extras = ["all"], version = "^5.4.1"}
 vega = {git = "https://github.com/vega/ipyvega"}
@@ -64,7 +63,6 @@ gtfparser = {git = "https://github.com/krooijers/gtfparser"}
 intervaltree = "^3.1.0"
 blitzgsea = {git = "https://github.com/MaayanLab/blitzgsea"}
 cloudpickle = "^3.1.1"
-torchviz = "^0.0.3"
 
 [build-system]
 requires = ["poetry-core"]
