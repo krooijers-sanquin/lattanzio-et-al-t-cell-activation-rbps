@@ -1,0 +1,25 @@
+# inspired by: https://github.com/TelethonKids/rstudio/blob/1a1284e8f805cc08063bbabb5ee93145d4e16f7e/docker-compose.yml
+
+services:
+  rstudio:
+    image: rocker/verse:4.3
+    container_name: rstudio
+    restart: on-failure
+    volumes:
+      - /etc/ca-certificates/extracted/tls-ca-bundle.pem:/etc/ssl/certs/ca-certificates.crt:ro
+      - type: bind
+        source: /home/k.rooijers/.cache/2024-biology-paper/rstudio/
+        target: /home/rstudio/project/
+      - type: volume
+        source: r_libs
+        target: /home/rstudio/lib
+    environment:
+      - PASSWORD=rstudio
+      - R_LIBS=/home/rstudio/lib/:/usr/local/lib/R/site-library:/usr/local/lib/R/library
+      #- R_LIBS_USER=/home/rstudio/lib/
+      #- R_LIBS_SITE=/home/rstudio/lib/
+    ports:
+      - 8787:8787
+
+volumes:
+  r_libs:
