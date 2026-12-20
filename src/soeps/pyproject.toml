@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "soeps"
+version = "0.1.0"
+description = "Toolkit to perform analyses on OOPS data"
+authors = ["Koos Rooijers <k.rooijers@sanquin.nl>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.13"
+pymc = "^5.10.3"
+numpy = ">=1.25"
+SciPy = "^1.11.4"
+tqdm = "^4.66.1"
+pandas = "^2.1.4"
+arviz = "^0.16.1"
+formulaic = "^1.0.1"
+colorcet = "^3.0.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
